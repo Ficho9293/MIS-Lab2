@@ -16,3 +16,8 @@ Flutter апликација за прикажување на рецепти с�
 - `lib/screens` - екрани
 - `lib/widgets` - компоненти за повторна употреба
 
+## Слики
+![Categories](screenshots/categories.png)
+![Meals](screenshots/meals.png)
+![Recipe Details](screenshots/details.png)
+![Random recipe](screenshots/random_recept.png)

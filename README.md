@@ -16,19 +16,3 @@ Flutter апликација за прикажување на рецепти с�
 - `lib/screens` - екрани
 - `lib/widgets` - компоненти за повторна употреба
 
-## Стартување
-
-```
-flutter create .
-flutter pub get
-flutter run
-```
-
-## Screenshots
-
-<!-- Додај ги сликите во папката screenshots/ и отстрани го овој коментар:
-![Категории](screenshots/categories.png)
-![Јадења](screenshots/meals.png)
-![Рецепт](screenshots/detail.png)
-![Рандом рецепт](screenshots/random.png)
--->
